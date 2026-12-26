@@ -1,0 +1,12 @@
+Regrade 1, 2026-12-26 14:44, right after the run. Clean copy, all six project and test files taken from the spec (the agent had left them unchanged).
+ ✓ tests/floating_tree.acceptance.test.js (12 tests) 3485ms
+      Tests  12 passed (12)
+visual gate {"skyTopGreen":0,"skyTopBrown":0.0029017857142857144,"canopyGreen":0.3497767857142857,"trunkBrown":0.46875,"colours":921}
+  ✓  1 tests/visual.smoke.spec.js:7:1 › default view shows sky, canopy and trunk, with zero errors (25.3s)
+  1 passed (26.6s)
+
+Regrade 2, 2026-12-26 19:21, same files. The laptop ran at about 60% of its earlier speed and drew the page without a GPU, so npm run smoke
+hit Playwright's 30 s limit four times. With --timeout=90000 and nothing else changed:
+      Tests  12 passed (12)
+visual gate {"skyTopGreen":0,"skyTopBrown":0.0029017857142857144,"canopyGreen":0.3494419642857143,"trunkBrown":0.46848958333333335,"colours":921}
+  ✓  1 tests/visual.smoke.spec.js:7:1 › default view shows sky, canopy and trunk, with zero errors (54.4s)
